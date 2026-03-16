@@ -6,6 +6,7 @@ client = OpenAI(
     api_key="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"
 )
 
+
 user_input = input("Введите вопрос: ")
 
 today = datetime.now().strftime("%d.%m.%Y")
